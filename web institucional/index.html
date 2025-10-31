@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=3">
+  <title>Colegio San Isidro — Institucional</title>
+  <meta name="description" content="Colegio San Isidro - Orientación Informática. Historia, contacto, novedades y promoción 2025.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo.png" alt="Logo Colegio San Isidro" class="logo">
+        <div>
+          <h1>Colegio San Isidro</h1>
+          <p class="tagline">Orientación Informática — Formación integral</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Menú principal">
+        <button id="btn-menu" class="menu-toggle" aria-expanded="false">☰</button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#promo">Promoción 2025</a></li>
+          <li><a href="#unidad">Unidad Académica</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2><strong>Educamos para el futuro digital</strong></h2>
+          <p>En el Colegio San Isidro formamos estudiantes críticos, creativos y preparados para la era tecnológica.</p>
+          <p class="cta-row">
+            <a class="btn" href="#promo">Conocé la Promo 2025</a>
+            <a class="btn ghost" href="#contacto">Contactanos</a>
+          </p>
+        </div>
+        <div class="hero-media">
+          <img src="promo.jpg" alt="Estudiantes de la promo 2025" width="620" height="520">
+        </div>
+      </div>
+    </section>
+
+    <section id="historia" class="section">
+      <div class="container">
+        <h2><strong>Historia</strong></h2>
+        <p>Fundado en 1990, el Colegio San Isidro se consolidó como un referente en educación media con orientación en informática. Nuestra propuesta combina contenidos técnicos con formación en valores y ciudadanía digital.</p>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <h4><strong>— Fundación</strong></h4>
+            <p>Inicio de actividades con ciclo básico y orientación tecnológica.</p>
+          </article>
+          <article class="timeline-item">
+            <h4><strong>— Implementación de laboratorios</strong></h4>
+            <p>Apertura de laboratorios de computación y robótica educativa.</p>
+          </article>
+          <article class="timeline-item">
+            <h4><strong>— Educación digital</strong></h4>
+            <p>Desarrollo de aulas virtuales y capacitación docente en entornos digitales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="promo" class="section promo">
+      <div class="container">
+        <h2><strong>Promoción 2025</strong></h2>
+        <p>Felicitaciones a la Promoción 2025. Compartimos logros, proyectos y actividades destacadas de los estudiantes.</p>
+
+        <div class="promo-cta">
+          <a class="btn" href="#contacto">Solicitar información sobre la promo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="unidad" class="section">
+      <div class="container">
+        <h2><strong>Oferta Académica</strong></h2>
+        <p>Nuestro plan de estudios incluye: Programación, Redes, Sistemas Digitales, Robótica, Base de Datos y Desarrollo de Soluciones Informáticas.</p>
+
+        <ul class="list-grid">
+          <li>
+            <h4><strong>Programación</strong></h4>
+            <p>Lenguajes: Python, JavaScript. Enfoque práctico y proyectos.</p>
+          </li>
+          <li>
+            <h4><strong>Redes y Comunicaciones</strong></h4>
+            <p>Conceptos de LAN/WAN, topologías y configuración básica.</p>
+          </li>
+          <li>
+            <h4><strong>Robótica</strong></h4>
+            <p>Proyectos con microcontroladores y diseño de sistemas mecatrónicos.</p>
+          </li>
+          <li>
+            <h4><strong>Desarrollo de interfaces</strong></h4>
+            <p>UX/UI y diseño de aplicaciones web y móviles.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <div class="container">
+        <h2><strong>Contacto</strong></h2>
+        <p>Completá el formulario y te responderemos a la brevedad.</p>
+
+        <form id="contact-form" class="contact-form" action="tratamiento.php" method="post">
+          <div class="form-row">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="form-row">
+            <label for="mensaje">Cuerpo</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          </div>
+          <div class="form-row">
+            <button type="submit" class="btn">Enviar</button>
+            <button type="button" id="btn-reset" class="btn ghost">Limpiar</button>
+          </div>
+          <div id="form-status" aria-live="polite"></div>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>Email:</strong> info@sanisidro.edu.ar</p>
+          <p><strong>Dirección:</strong> Bonaire 1964, Córdoba</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Colegio San Isidro — Todos los derechos reservados.</p>
+      <nav class="social">
+        <a href="#" aria-label="Instagram">IG</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="newFile.js"></script>
+</body>
+</html>
